@@ -1,0 +1,8 @@
+node_modules/
+.firebase/
+.firebaserc
+*-debug.log
+.env*
+# 배포할 때 deploy.mjs가 자동으로 만드는 파일
+games/3min-ant/public/config.json
+.DS_Store
